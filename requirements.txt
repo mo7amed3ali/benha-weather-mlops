@@ -1,0 +1,12 @@
+requests
+pandas
+numpy
+scikit-learn
+lightgbm
+joblib
+streamlit
+plotly
+matplotlib
+seaborn
+statsmodels
+ipykernel
