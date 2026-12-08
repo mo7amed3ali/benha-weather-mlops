@@ -1,1 +1,2 @@
 run_date,target_date,horizon_day,pred_temp_max,temperature_2m_max,abs_err_max,pred_temp_min,temperature_2m_min,abs_err_min
+2026-12-07,2026-12-07,1,19.19,18.2,0.99,8.88,11.7,2.82
